@@ -1695,3 +1695,126 @@ footer {
         font-size: 22px;
     }
 }
+
+/* =========================================
+   HOME PAGE MOBILE SIDEWAYS SCROLL FIX
+   ========================================= */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+@media (max-width: 700px) {
+
+    /* Keep all main sections inside the phone screen */
+    .home-hero,
+    .hero-art,
+    .track-section,
+    .countdown-section,
+    .promo-grid,
+    .ticker,
+    .footer {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    /* Fix album artwork layout */
+    .hero-art {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 10px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-left {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hero-logo {
+        max-width: 100%;
+    }
+
+    .album-art {
+        width: 75%;
+        max-width: 300px;
+        height: auto;
+        margin: 15px auto;
+    }
+
+    /* FIX TRACK SECTION OVERFLOW */
+    .track-section {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        column-gap: 0;
+        gap: 20px;
+        padding: 0 15px;
+        margin: 45px auto;
+    }
+
+    .track-section h1 {
+        width: 100%;
+        padding-right: 0;
+        font-size: 60px;
+    }
+
+    .track-list {
+        width: 100%;
+        min-width: 0;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .track-list li {
+        width: 100%;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* Keep promotional sections inside the screen */
+    .promo-grid {
+        padding: 0 15px;
+        gap: 30px;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Prevent images from extending outside sections */
+    img {
+        max-width: 100%;
+    }
+
+    /* Prevent long text from stretching the page */
+    .home-hero p,
+    .promo-grid p {
+        overflow-wrap: anywhere;
+    }
+
+    /* Keep moving announcement inside the screen */
+    .ticker {
+        overflow: hidden;
+    }
+
+}
+
+/* EXTRA SMALL PHONE FIX */
+@media (max-width: 390px) {
+
+    .track-section {
+        padding: 0 12px;
+    }
+
+    .album-art {
+        width: 80%;
+        max-width: 270px;
+    }
+
+    .hero-art {
+        padding: 0 5px;
+    }
+
+}
