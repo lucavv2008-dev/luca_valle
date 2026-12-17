@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop the official No Permission merchandise collection by Solo V.">
+    <title>  NO PERMISSION SOLO V | MERCH </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- HEADER SECTION -->
+<header class="site-header">
+
+    <a href="index.html" class="side-logo">
+        <span>NO PERMISSION</span>
+        <img src="Images/0.png" alt="No Permission logo">
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="features.html">ABOUT</a>
+        <a class="active" href="order.html">MERCH</a>
+    </nav>
+
+</header>
+
+<!-- MAIN SECTION -->
+<main>
+
+    <section class="order-hero">
+
+        <div class="section-label">OFFICIAL MERCH</div>
+
+        <h1>
+            WEARING THE<br>
+            <em>MESSAGE</em>
+        </h1>
+
+        <h2>HOW TO ORDER:</h2>
+
+        <p>
+            SCROLL DOWN TO PUT IN YOUR INFORMATION TO MAKE<br>
+            YOUR ORDER LIKE YOUR FULL NAME, EMAIL ADDRESS,<br>
+            PHONE NUMBER, SHIPPING ADDRESS, AND AFTER THAT<br>
+            CLICK THE SUBMIT ORDER BUTTON AFTER PUTTING IN<br>
+            YOUR INFORMATION!
+        </p>
+
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+        </div>
+    </div>
+
+    <section class="bestsellers">
+
+        <h2>BEST <span>SELLERS</span></h2>
+
+        <div class="product-filters" role="group" aria-label="Filter merchandise">
+            <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">ALL GEAR</button>
+            <button type="button" class="filter-button" data-filter="apparel" aria-pressed="false">APPAREL</button>
+            <button type="button" class="filter-button" data-filter="accessories" aria-pressed="false">ACCESSORIES</button>
+        </div>
+
+        <p class="filter-feedback" id="filterFeedback" aria-live="polite">SHOWING ALL MERCH</p>
+
+        <div class="product-grid">
+
+            <article class="product" data-category="apparel">
+
+                <div class="product-image">
+                    <img src="Images/nopermissionshirt.png"
+                         alt="No Permission album cover T-shirt"
+                         loading="lazy"
+                         decoding="async">
+                </div>
+
+                <h3>
+                    NO PERMISSION<br>
+                    COVER T-SHIRT
+                </h3>
+
+                <b>$39.99</b>
+
+                <button type="button" class="add-to-order" data-product="39.99">ADD TO ORDER +</button>
+
+            </article>
+
+            <article class="product" data-category="apparel">
+
+                <div class="product-image">
+                    <img src="Images/nopermissionsweatshirt.png"
+                         alt="No Permission text sweatshirt"
+                         loading="lazy"
+                         decoding="async">
+                </div>
+
+                <h3>
+                    NO PERMISSION<br>
+                    TEXT SWEATER
+                </h3>
+
+                <b>$59.99</b>
+
+                <button type="button" class="add-to-order" data-product="59.99">ADD TO ORDER +</button>
+
+            </article>
+
+            <article class="product" data-category="accessories">
+
+                <div class="product-image">
+                    <img src="Images/nopermissionbeanie.png"
+                         alt="No Permission black beanie"
+                         loading="lazy"
+                         decoding="async">
+                </div>
+
+                <h3>
+                    NO PERMISSION<br>
+                    BLACK BEANIE
+                </h3>
+
+                <b>$19.99</b>
+
+                <button type="button" class="add-to-order" data-product="19.99">ADD TO ORDER +</button>
+
+            </article>
+
+            <article class="product" data-category="apparel">
+
+                <div class="product-image">
+                    <img src="Images/redchainpants.png"
+                         alt="No Permission red chain track pants"
+                         loading="lazy"
+                         decoding="async">
+                </div>
+
+                <h3>
+                    RED CHAINS<br>
+                    SWEATPANTS
+                </h3>
+
+                <b>$29.99</b>
+
+                <button type="button" class="add-to-order" data-product="29.99">ADD TO ORDER +</button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+            <span>10 TRACKS × NO PERMISSION × SPOTIFY JANUARY 11TH ×</span>
+        </div>
+    </div>
+
+    <!-- CHECKOUT AREA -->
+    <section class="order-area merch-checkout">
+
+        <!-- CHECKOUT HEADING -->
+        <div class="checkout-heading">
+            <h2>PLACE YOUR<br><span>ORDER</span></h2>
+            <p>CHOOSE YOUR GEAR. WEAR THE MESSAGE.</p>
+        </div>
+
+        <div class="checkout-layout">
+
+            <form class="checkout-form" id="merchOrderForm">
+
+                <h3>01 / YOUR INFORMATION</h3>
+
+                <div class="checkout-fields">
+                    <input type="text" name="fullname"
+                           placeholder="FULL NAME *" required>
+
+                    <input type="email" name="email"
+                           placeholder="EMAIL ADDRESS *" required>
+
+                    <input type="tel" name="phone"
+                           placeholder="PHONE NUMBER *" required>
+                </div>
+
+                <h3>02 / SHIPPING ADDRESS</h3>
+
+                <div class="checkout-fields">
+                    <input type="text" name="address"
+                           placeholder="STREET ADDRESS *" required>
+
+                    <input type="text" name="city"
+                           placeholder="CITY *" required>
+
+                    <input type="text" name="province"
+                           placeholder="PROVINCE / STATE *" required>
+
+                    <input type="text" name="postal"
+                           placeholder="POSTAL / ZIP CODE *" required>
+
+                    <input type="text" name="country"
+                           placeholder="COUNTRY *" required>
+                </div>
+
+                <h3>03 / CHOOSE YOUR MERCH</h3>
+
+                <label for="merchProduct">SELECT YOUR PRODUCT</label>
+
+                <select id="merchProduct" name="product" required>
+                    <option value="">CHOOSE YOUR MERCH</option>
+
+                    <option value="39.99" data-name="No Permission Cover T-Shirt">
+                        NO PERMISSION COVER T-SHIRT — $39.99
+                    </option>
+
+                    <option value="59.99" data-name="No Permission Text Sweater">
+                        NO PERMISSION TEXT SWEATER — $59.99
+                    </option>
+
+                    <option value="19.99" data-name="No Permission Black Beanie">
+                        NO PERMISSION BLACK BEANIE — $19.99
+                    </option>
+
+                    <option value="29.99" data-name="Red Cracking Chains Sweatpants">
+                        RED CRACKING CHAINS SWEATPANTS — $29.99
+                    </option>
+                </select>
+
+                <div class="checkout-fields">
+
+                    <div>
+                        <label for="merchSize">SELECT SIZE</label>
+
+                        <select id="merchSize" name="size" required>
+                            <option value="">CHOOSE SIZE</option>
+                            <option>XS</option>
+                            <option>S</option>
+                            <option>M</option>
+                            <option>L</option>
+                            <option>XL</option>
+                            <option>XXL</option>
+                            <option>ONE SIZE</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="merchQuantity">QUANTITY</label>
+
+                        <input type="number" id="merchQuantity"
+                               name="quantity" min="1" max="10"
+                               value="1" required>
+                    </div>
+
+                </div>
+
+                <h3>04 / EXTRA INFORMATION</h3>
+
+                <textarea name="comments"
+                          placeholder="SPECIAL REQUESTS OR ADDITIONAL COMMENTS (OPTIONAL)"></textarea>
+
+                <!-- SUBMIT ORDER BUTTON -->
+                <button type="submit" class="red-button checkout-button">
+                    PLACE MY ORDER
+                </button>
+
+                <!-- SCHOOL PROJECT DEMO NOTICE -->
+                <p class="checkout-demo">
+                    SCHOOL PROJECT DEMO — NO REAL PAYMENTS OR ORDERS ARE PROCESSED.
+                </p>
+
+            </form>
+
+            <aside class="order-summary">
+
+                <p class="checkout-label">YOUR CART</p>
+                <h3>ORDER SUMMARY</h3>
+
+                <div class="summary-line">
+                    <span>SELECTED ITEM</span>
+                    <strong id="summaryProduct">NOT SELECTED</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>SIZE</span>
+                    <strong id="summarySize">—</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>QUANTITY</span>
+                    <strong id="summaryQuantity">1</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>ITEM PRICE</span>
+                    <strong id="summaryPrice">$0.00</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>SUBTOTAL</span>
+                    <strong id="summaryTotal">$0.00</strong>
+                </div>
+
+                <p class="summary-note">
+                    Shipping and taxes are not included in this school-project demo.
+                </p>
+
+                <div class="summary-message">
+                    YOUR LIFE.<br>
+                    YOUR RULES.<br>
+                    <span>NO PERMISSION NEEDED.</span>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+    <script>
+
+
+    const merchProduct = document.getElementById("merchProduct");
+    const merchSize = document.getElementById("merchSize");
+    const merchQuantity = document.getElementById("merchQuantity");
+
+
+
+    function updateOrderSummary() {
+
+        const price = Number(merchProduct.value) || 0;
+        const quantity = Number(merchQuantity.value) || 1;
+        const selectedOption = merchProduct.options[merchProduct.selectedIndex];
+
+        document.getElementById("summaryProduct").textContent =
+            selectedOption.dataset.name || "NOT SELECTED";
+
+        document.getElementById("summarySize").textContent =
+            merchSize.value || "—";
+
+        document.getElementById("summaryQuantity").textContent =
+            quantity;
+
+        document.getElementById("summaryPrice").textContent =
+            "$" + price.toFixed(2);
+
+        document.getElementById("summaryTotal").textContent =
+            "$" + (price * quantity).toFixed(2);
+    }
+
+
+
+    merchProduct.addEventListener("change", updateOrderSummary);
+    merchSize.addEventListener("change", updateOrderSummary);
+    merchQuantity.addEventListener("input", updateOrderSummary);
+
+
+
+    document.getElementById("merchOrderForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert("THANK YOU! Your No Permission merch order demo has been completed. No real order or payment was processed.");
+
+    });
+
+    updateOrderSummary();
+
+    </script>
+
+</main>
+
+<section class="spotify">
+
+    <h2>SUPPORT <span>SOLO V</span> ON</h2>
+
+    <div class="spotify-word">
+        <img src="Images/spotify-logo.png"
+             alt="Spotify logo"
+             loading="lazy"
+             decoding="async">
+    </div>
+
+    <p>
+        Follow Solo V on Spotify to be the first to listen to the new album.
+    </p>
+
+    <a href="https://open.spotify.com/"
+       class="spotify-button"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        FOLLOW ON SPOTIFY
+
+    </a>
+
+</section>
+
+<!-- FOOTER SECTION -->
+<footer class="footer">
+
+    <nav aria-label="Footer navigation">
+        <a href="index.html">HOME</a>
+        <a href="features.html">ABOUT</a>
+        <a href="order.html">MERCH</a>
+    </nav>
+
+    <small>
+        NO PERMISSION WEBSITE<br>
+        ON SPOTIFY JANUARY 11TH · © 2026 · ALL RIGHTS RESERVED
+    </small>
+
+</footer>
+
+<button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+<script>
+
+/* 1. MERCH CATEGORY FILTERS: SHOW ALL GEAR, APPAREL, OR ACCESSORIES */
+
+const filterButtons = document.querySelectorAll(".filter-button");
+const productCards = document.querySelectorAll(".product[data-category]");
+const filterFeedback = document.getElementById("filterFeedback");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const filter = button.dataset.filter;
+        let shown = 0;
+
+        /* UPDATES WHICH CATEGORY BUTTON IS ACTIVE */
+        filterButtons.forEach(item => {
+
+            const active = item === button;
+
+            item.classList.toggle("active", active);
+            item.setAttribute("aria-pressed", String(active));
+
+        });
+
+        /* SHOWS ONLY PRODUCTS IN THE SELECTED CATEGORY */
+        productCards.forEach(card => {
+
+            const visible = filter === "all" || card.dataset.category === filter;
+
+            card.hidden = !visible;
+
+            if (visible) shown++;
+
+        });
+
+        /* UPDATES THE CATEGORY FEEDBACK MESSAGE */
+        filterFeedback.textContent = `SHOWING ${shown} ${filter === "all" ? "ITEMS" : filter.toUpperCase() + " ITEMS"}`;
+
+    });
+
+});
+
+
+/* 2. ADD TO ORDER: SELECTS THE PRODUCT AND SCROLLS TO THE CHECKOUT FORM */
+
+document.querySelectorAll(".add-to-order").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        /* SELECTS THE PRODUCT IN THE CHECKOUT DROPDOWN */
+        const productSelect = document.getElementById("merchProduct");
+
+        productSelect.value = button.dataset.product;
+
+        /* UPDATES THE ORDER SUMMARY */
+        productSelect.dispatchEvent(new Event("change", { bubbles: true }));
+
+        /* SCROLLS TO THE CHECKOUT FORM */
+        document.getElementById("merchOrderForm").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+        /* TEMPORARILY CHANGES THE BUTTON TEXT */
+        const originalText = button.textContent;
+
+        button.textContent = "ADDED ✓";
+        button.classList.add("added");
+
+        /* RESTORES THE ORIGINAL BUTTON TEXT */
+        window.setTimeout(() => {
+
+            button.textContent = originalText;
+            button.classList.remove("added");
+
+        }, 1400);
+
+    });
+
+});
+
+
+/* 3. SCROLL PROGRESS BAR AND BACK-TO-TOP BUTTON */
+
+const progressBar = document.getElementById("scrollProgress");
+const topButton = document.querySelector(".back-to-top");
+
+function updateScrollUI() {
+
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+
+    progressBar.style.width = `${scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0}%`;
+
+    topButton.classList.toggle("visible", window.scrollY > 450);
+
+}
+
+/* LISTENS FOR PAGE SCROLLING */
+window.addEventListener("scroll", updateScrollUI, { passive: true });
+
+/* RUNS THE SCROLL UPDATE */
+updateScrollUI();
+
+/* SCROLLS BACK TO THE TOP WHEN CLICKED */
+topButton.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+</script>
+
+</body>
+</html>

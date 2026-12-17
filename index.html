@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NO PERMISSION SOLO V | HOME </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER SECTION -->
+
+
+<header class="site-header">
+    <a href="index.html" class="side-logo">
+        <span>NO PERMISSION</span>
+        <img src="Images/0.png" alt="No Permission Logo">
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a class="active" href="index.html">HOME</a>
+        <a href="features.html">ABOUT</a>
+        <a href="order.html">MERCH</a>
+    </nav>
+</header>
+
+<!-- MAIN SECTION -->
+
+
+<main>
+
+    <section class="home-hero">
+        <div class="hero-art">
+
+            <div class="hero-left">
+
+                <div class="release-label">
+                    NEW ALBUM · ON SPOTIFY JANUARY 11TH
+                </div>
+
+                <img class="hero-logo"
+                     src="Images/nopermissionlogo.png"
+                     alt="No Permission Logo">
+
+                <p>
+                    YOUR LIFE. YOUR RULES.<br>
+                    NO APPROVAL NEEDED.<br>
+                    NO PERMISSION REQUIRED.<br>
+                    THIS IS YOUR MOMENT.
+                </p>
+
+                <a href="features.html" class="red-button">
+                    DISCOVER THE ALBUM
+                </a>
+
+            </div>
+
+            <img class="album-art"
+                 src="Images/nopermissioncover.png"
+                 alt="No Permission Album Cover">
+
+        </div>
+    </section>
+
+
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+        </div>
+    </div>
+
+    <section class="track-section">
+
+        <h1>
+            TRACK<br>
+            <span>LIST</span>
+        </h1>
+
+
+<ol class="track-list" id="track-section">
+    <li><b>BE YOURSELF, NOT BROKEN</b></li>
+    <li><b>THAT'S MY CALL</b></li>
+    <li><b>MAKE IT RIGHT</b></li>
+    <li><b>STILL HERE</b></li>
+    <li><b>MOVING AT MY PACE</b></li>
+    <li><b>I'M DONE WITH YOUR PLANS FOR ME</b></li>
+    <li><b>BIG PLACE, SMALL TALK</b></li>
+    <li><b>I CHOOSE THE DOOR</b></li>
+    <li><b>NO BORROWED FACE</b></li>
+    <li><b>LOCK IDENTITY</b></li>
+</ol>
+
+
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+        </div>
+    </div>
+
+    <section class="countdown-section">
+
+        <h2>ALBUM RELEASE COUNTDOWN</h2>
+
+        <div class="countdown">
+
+            <div>
+                <strong id="days">00</strong>
+                <small>DAYS</small>
+            </div>
+
+            <div>
+                <strong id="hours">00</strong>
+                <small>HOURS</small>
+            </div>
+
+            <div>
+                <strong id="minutes">00</strong>
+                <small>MINUTES</small>
+            </div>
+
+            <div>
+                <strong id="seconds">00</strong>
+                <small>SECONDS</small>
+            </div>
+
+        </div>
+
+        <p class="countdown-message" id="countdown-message">
+            THE COUNTDOWN HAS BEGUN.
+        </p>
+
+    </section>
+
+    <script>
+        const releaseDate = new Date("January 11, 2027 00:00:00").getTime();
+
+        function updateCountdown() {
+
+            const now = new Date().getTime();
+            const difference = releaseDate - now;
+
+            if (difference <= 0) {
+
+                document.getElementById("days").textContent = "00";
+                document.getElementById("hours").textContent = "00";
+                document.getElementById("minutes").textContent = "00";
+                document.getElementById("seconds").textContent = "00";
+
+                document.getElementById("countdown-message").textContent =
+                    "NO PERMISSION IS OUT NOW!";
+
+                return;
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((difference / (1000 * 60)) % 60);
+            const seconds = Math.floor((difference / 1000) % 60);
+
+            document.getElementById("days").textContent = String(days).padStart(2, "0");
+            document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+            document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+            document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+            <span>10 TRACKS × NO PERMISSION × SOLO V × JANUARY 11TH × </span>
+        </div>
+    </div>
+
+    <section class="promo-grid">
+
+        <article>
+            <h2>
+                NOBODY<br>
+                HANDS<br>
+                <em>FREEDOM</em>
+            </h2>
+
+            <p>
+                DISCOVER THE MESSAGE<br>
+                BEHIND NO PERMISSION.<br>
+                YOUR LIFE. YOUR CHOICES.
+            </p>
+
+            <a href="features.html" class="red-button">
+                THE ALBUM STORY
+            </a>
+        </article>
+
+        <article>
+            <h2>
+                WEAR<br>
+                THE<br>
+                <em>MESSAGE</em>
+            </h2>
+
+            <p>
+                FREEDOM. INDEPENDENCE.<br>
+                SELF-EXPRESSION.<br>
+                NO PERMISSION NEEDED.
+            </p>
+
+            <a href="order.html" class="red-button">
+                SHOP THE MERCH
+            </a>
+        </article>
+
+    </section>
+
+</main>
+
+<!-- SPOTIFY SECTION -->
+
+<section class="spotify">
+
+    <h2>SUPPORT <span>SOLO V</span> ON</h2>
+
+    <div class="spotify-word">
+        <img src="Images/spotify-logo.png"
+             alt="Spotify">
+    </div>
+
+    <p>FOLLOW SOLO V AND GET READY FOR NO PERMISSION.</p>
+
+    <a href="https://open.spotify.com/"
+       class="spotify-button"
+       target="_blank"
+       rel="noopener noreferrer">
+        FOLLOW ON SPOTIFY
+    </a>
+
+</section>
+
+<!-- FOOTER SECTION -->
+
+<footer class="footer">
+
+    <nav aria-label="Footer navigation">
+        <a href="index.html">HOME</a>
+        <a href="features.html">ABOUT</a>
+        <a href="order.html">MERCH</a>
+    </nav>
+
+    <small>
+        NO PERMISSION WEBSITE<br>
+        SOLO V · JANUARY 11TH, 2027 · © 2026
+    </small>
+
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<button class="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        title="Back to top">
+    ↑
+</button>
+
+<!-- BACK TO TOP SCRIPT -->
+<script>
+    const backToTop = document.querySelector(".back-to-top");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 450) {
+            backToTop.classList.add("visible");
+        } else {
+            backToTop.classList.remove("visible");
+        }
+    });
+
+    backToTop.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+</script>
+
+</body>
+</html>
