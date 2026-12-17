@@ -4,14 +4,14 @@
 /* CUSTOM FONTS */
 @font-face {
     font-family: Bebas;
-    src: url("fonts/bebas.woff") format("woff");
+    src: url("Fonts/bebas.woff") format("woff");
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: Marker, cursive,
-    src: url("fonts/permanent-marker.ttf") format("truetype");
+    src: url("Fonts/permanent-marker.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
 }
