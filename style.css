@@ -10,7 +10,7 @@
 }
 
 @font-face {
-    font-family: Marker; 
+    font-family: Marker, cursive;
     src: url("Fonts/permanent-marker.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
@@ -68,7 +68,7 @@ a {
 
 .side-logo span {
     color: #ed202b;
-    font-family: Marker, cursive,
+    font-family: Marker, cursive;
     font-size: 16px;
     letter-spacing: 1px;
     white-space: nowrap;
@@ -1640,9 +1640,7 @@ footer {
     }
 }
 
-/* =========================================
-   BACK TO TOP BUTTON
-========================================= */
+/* BACK TO TOP BUTTON */
 
 .back-to-top {
     position: fixed;
@@ -1696,9 +1694,7 @@ footer {
     }
 }
 
-/* =========================================
-   HOME PAGE MOBILE SIDEWAYS SCROLL FIX
-   ========================================= */
+/* HOME PAGE MOBILE SIDEWAYS SCROLL FIX */
 
 html,
 body {
