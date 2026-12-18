@@ -32,7 +32,7 @@ body {
     padding: 0;
     background: #000 url("Images/websitebackground.png") center center / cover fixed;
     color: #fff;
-    font-family: Marker, cursive;
+    font-family: Arial, Helvetica, sans-serif;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
@@ -70,7 +70,7 @@ a {
 
 .side-logo span {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: Bebas;
     font-size: 16px;
     letter-spacing: 1px;
     white-space: nowrap;
@@ -107,7 +107,7 @@ a {
 .site-header nav a:hover,
 .site-header nav a.active {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: Bebas;
 }
 
 /* HOME PAGE HERO */
@@ -192,7 +192,7 @@ a {
     padding-right: 20px;
     white-space: nowrap;
     color: white;
-    font-family: Marker, cursive;
+    font-family: Bebas, sans-serif;
     font-size: 22px;
     font-weight: normal;
     letter-spacing: 3px;
@@ -249,7 +249,7 @@ a {
     min-height: 40px;
     padding-left: 48px;
     counter-increment: track;
-    font-family: Marker, cursive;
+    font-family: Bebas, sans-serif;
     font-size: 13px;
     letter-spacing: 1px;
 }
@@ -1020,7 +1020,7 @@ textarea:focus-visible {
 
 .inspiration-copy .kicker {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: Bebas, sans-serif;
     font-size: 13px;
 }
 
@@ -1157,7 +1157,7 @@ textarea:focus-visible {
 
 .spotify h2 span {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: Bebas, sans-serif;
 }
 
 .spotify-word img {
@@ -1210,7 +1210,7 @@ footer {
 
 .spotify h2 span {
     color: #d10000;
-    font-family: Marker, cursive !important;
+    font-family: Bebas, sans-serif;
 }
 
 /* FIX MERCH IMAGE SPACING AND SIDEWAYS OVERFLOW */
@@ -1815,4 +1815,526 @@ body {
         padding: 0 5px;
     }
 
+}
+
+/* NO PERMISSION - IMPROVED MOBILE WEBSITE DESIGN HOME, ABOUT AND MERCH PAGES */
+
+/* PREVENT SIDEWAYS SCROLLING */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+main,
+section,
+article {
+    min-width: 0;
+}
+
+/* TABLET AND PHONE SETTINGS */
+@media (max-width: 700px) {
+
+    /* HEADER AND NAVIGATION */
+    .site-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        padding: 15px 10px;
+    }
+
+    .side-logo {
+        justify-content: center;
+    }
+
+    .side-logo span {
+        font-size: 16px;
+    }
+
+    .side-logo img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .site-header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .site-header nav a {
+        padding: 8px 10px;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    /* HOME PAGE HERO */
+    .home-hero {
+        padding: 35px 15px;
+    }
+
+    .hero-art {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 100%;
+        margin: 15px auto;
+    }
+
+    .hero-left {
+        width: 100%;
+        flex: none;
+        text-align: center;
+    }
+
+    .release-label {
+        max-width: 100%;
+        padding: 8px 12px;
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-logo {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .hero-left p {
+        max-width: 330px;
+        margin: 18px auto;
+        padding: 0 8px;
+        font-size: 11px;
+        line-height: 1.9;
+        letter-spacing: 1.5px;
+    }
+
+    .album-art {
+        width: 85%;
+        max-width: 330px;
+        margin: 10px auto;
+    }
+
+    /* BUTTONS */
+    .red-button,
+    .spotify-button {
+        display: inline-block;
+        max-width: 100%;
+        padding: 13px 20px;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    /* MOVING TEXT BANNERS */
+    .ticker {
+        padding: 9px 0;
+        margin: 15px 0;
+    }
+
+    .ticker-track span {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+
+    /* TRACK LIST */
+    .track-section {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+        margin: 45px auto;
+        padding: 0 18px;
+    }
+
+    .track-section h1 {
+        font-size: 65px;
+        text-align: center;
+    }
+
+    .track-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .track-list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .track-list li {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-width: 0;
+        min-height: 52px;
+        padding: 12px;
+        gap: 12px;
+        font-size: 11px;
+    }
+
+    .track-list li b {
+        min-width: 0;
+        font-size: 11px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    /* COUNTDOWN */
+    .countdown-section {
+        padding: 35px 12px;
+    }
+
+    .countdown-section h2 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .countdown {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        max-width: 360px;
+        margin: auto;
+    }
+
+    .countdown div {
+        width: 100%;
+        min-width: 0;
+        padding: 15px 5px;
+    }
+
+    .countdown strong {
+        font-size: 36px;
+    }
+
+    .countdown small {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    /* HOME PROMOTIONAL CARDS */
+    .promo-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+        margin: 35px auto;
+        padding: 0 18px;
+    }
+
+    .promo-grid article {
+        padding: 25px 15px;
+    }
+
+    .promo-grid h2,
+    .wear-section h2 {
+        font-size: 38px;
+    }
+
+    /* ABOUT PAGE INTRODUCTION */
+    .feature-hero {
+        padding: 45px 15px;
+    }
+
+    .feature-hero h1,
+    .order-hero h1 {
+        font-size: clamp(42px, 11vw, 58px);
+        line-height: 0.95;
+        overflow-wrap: break-word;
+    }
+
+    .feature-hero p {
+        max-width: 340px;
+        margin: 15px auto;
+        font-size: 10px;
+        line-height: 1.8;
+        letter-spacing: 1px;
+    }
+
+    /* ABOUT PAGE INSPIRATION */
+    .inspiration {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+        width: 100%;
+        margin: 35px auto;
+        padding: 0 18px;
+    }
+
+    .inspiration-copy {
+        width: 100%;
+        text-align: center;
+    }
+
+    .inspiration-copy h2 {
+        font-size: 36px;
+    }
+
+    .inspiration-copy p {
+        font-size: 11px;
+        line-height: 1.9;
+        letter-spacing: 1px;
+    }
+
+    .inspiration-copy .kicker {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .artist-photo {
+        display: block;
+        width: 85%;
+        max-width: 330px;
+        max-height: 450px;
+        margin: 10px auto;
+        transform: none;
+    }
+
+    /* WEAR THE MESSAGE */
+    .wear-section {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* MERCH INTRODUCTION */
+    .order-hero {
+        min-height: 0;
+        padding: 45px 15px;
+    }
+
+    .order-hero p {
+        max-width: 340px;
+        margin: 15px auto;
+        font-size: 10px;
+        line-height: 1.8;
+        letter-spacing: 1px;
+    }
+
+    /* MERCH PRODUCT AREA */
+    .bestsellers {
+        width: 100%;
+        margin: 40px auto;
+        padding: 0 12px;
+    }
+
+    .bestsellers > h2 {
+        font-size: 36px;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+    }
+
+    .product {
+        min-width: 0;
+        padding: 9px;
+    }
+
+    .product-image {
+        width: 100%;
+        height: 170px;
+    }
+
+    .product h3 {
+        min-height: 0;
+        font-size: 17px;
+        line-height: 1.2;
+    }
+
+    .product b {
+        font-size: 21px;
+    }
+
+    .add-to-order {
+        width: 100%;
+        padding: 11px 5px;
+        font-size: 14px;
+    }
+
+    /* MERCH FILTER BUTTONS */
+    .product-filters {
+        gap: 8px;
+        padding: 0 8px;
+    }
+
+    .filter-button {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    /* ORDER FORM */
+    .order-area {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+        margin: 40px auto;
+        padding: 20px 15px;
+    }
+
+    .order-area h2 {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .order-form {
+        width: 100%;
+        max-width: 450px;
+        margin: auto;
+    }
+
+    /* CHECKOUT */
+    .merch-checkout {
+        padding: 40px 12px;
+    }
+
+    .checkout-heading {
+        margin-bottom: 30px;
+    }
+
+    .checkout-heading h2 {
+        font-size: 32px;
+        line-height: 1.1;
+    }
+
+    .checkout-form,
+    .order-summary {
+        width: 100%;
+        padding: 18px 14px;
+    }
+
+    .checkout-fields {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .checkout-form input,
+    .checkout-form select,
+    .checkout-form textarea {
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    .summary-line,
+    .summary-total {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    /* MESSAGE PANELS */
+    .message-pillars {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin: 40px auto;
+        padding: 0 15px;
+    }
+
+    /* SPOTIFY SECTION */
+    .spotify {
+        padding: 35px 15px;
+    }
+
+    .spotify h2 {
+        font-size: 32px;
+    }
+
+    .spotify p {
+        max-width: 330px;
+        margin: 15px auto;
+        font-size: 10px;
+        line-height: 1.8;
+        letter-spacing: 1px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 25px 12px;
+    }
+
+    .footer nav {
+        gap: 15px;
+    }
+
+    .footer nav a {
+        font-size: 11px;
+    }
+
+    .footer small {
+        font-size: 8px;
+        line-height: 2;
+    }
+
+    /* BACK TO TOP BUTTON */
+    .back-to-top {
+        right: 14px;
+        bottom: 14px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
+
+    .site-header nav {
+        gap: 6px;
+    }
+
+    .site-header nav a {
+        padding: 7px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .side-logo span {
+        font-size: 13px;
+    }
+
+    .album-art {
+        width: 90%;
+    }
+
+    .track-section h1 {
+        font-size: 55px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+    .countdown strong {
+        font-size: 30px;
+    }
+
+    .feature-hero h1,
+    .order-hero h1 {
+        font-size: 43px;
+    }
 }
